@@ -88,6 +88,7 @@ export function MaintenanceRequestForm() {
                 <TextInput
                   name="requesterName"
                   autoComplete="name"
+                  data-lpignore="true"
                   placeholder="e.g. Alex Morgan"
                   maxLength={120}
                   block
@@ -106,6 +107,7 @@ export function MaintenanceRequestForm() {
                   name="requesterEmail"
                   type="email"
                   autoComplete="email"
+                  data-lpignore="true"
                   placeholder="you@example.com"
                   maxLength={254}
                   block
@@ -123,6 +125,7 @@ export function MaintenanceRequestForm() {
                 <TextInput
                   name="propertyAddress"
                   autoComplete="street-address"
+                  data-lpignore="true"
                   placeholder="Street address"
                   maxLength={240}
                   block
@@ -139,6 +142,7 @@ export function MaintenanceRequestForm() {
                 <FormControl.Label>Unit or apartment</FormControl.Label>
                 <TextInput
                   name="unitNumber"
+                  data-lpignore="true"
                   placeholder="e.g. 4B or N/A"
                   maxLength={80}
                   block
@@ -202,6 +206,7 @@ export function MaintenanceRequestForm() {
                 <FormControl.Label>Describe the issue</FormControl.Label>
                 <Textarea
                   name="description"
+                  data-lpignore="true"
                   placeholder="What happened, where is it, and when did you first notice it?"
                   rows={5}
                   maxLength={3000}
